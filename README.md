@@ -9,3 +9,4 @@
 ## Production build
 Run `npm run build`.
 
+git push
