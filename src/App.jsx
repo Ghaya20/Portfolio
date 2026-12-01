@@ -102,7 +102,7 @@ const experiences = [
     role: "B.Tech · Computer Science and Business Systems",
     company: "Sri Sairam Engineering College · Chennai",
     detail:
-      "Built a foundation in programming, databases, software development and problem solving. CGPA: 7.87.",
+      "Built a foundation in programming, databases, software development and problem solving. CGPA: 8.01.",
   },
 ];
 const tools = [
@@ -253,7 +253,7 @@ function App() {
             <p className="mb-4 font-mono text-[11px] tracking-widest text-[#929486]">
               HELLO, I’M
             </p>
-            <h1 className="text-[clamp(54px,9vw,133px)] font-extrabold leading-[.88] tracking-[-.095em]">
+            <h1 className="text-[clamp(44px,9vw,133px)] font-extrabold leading-[.88] tracking-[-.095em]">
               GHAYATHIRE
               <span className="text-transparent [-webkit-text-stroke:1px_#e8e9df]">
                 LAKSHHME
